@@ -15,8 +15,8 @@ const app = express();
 
 // CORS Configuration
 const corsOptions = {
-  // origin: ["https://shadowx-frontend.onrender.com"],
-  origin: "*",
+  origin: ["https://shadowx-frontend.onrender.com"],
+  // origin: "*",
   methods: "GET, POST, PUT, DELETE, PATCH, OPTIONS",
   credentials: true,
   allowedHeaders: ["Content-Type", "Authorization"],
@@ -29,8 +29,8 @@ app.options("*", cors(corsOptions)); // Handle preflight requests
 app.use((req, res, next) => {
   res.header(
     "Access-Control-Allow-Origin",
-    // "https://shadowx-frontend.onrender.com",
-    "*"
+     "https://shadowx-frontend.onrender.com",
+    // "*"
   );
   res.header(
     "Access-Control-Allow-Methods",
